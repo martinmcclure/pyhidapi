@@ -156,8 +156,8 @@ def __load_hidapi():
     if __hidapi is None:
         # Search for the hidapi library.
         __libpath = find_library('hidapi') or\
-                    find_library('hidapi-hidraw') or\
                     find_library('hidapi-libusb')
+#                    find_library('hidapi-hidraw') or\
         if __libpath is None:
             raise RuntimeError('Could not find the hidapi shared library.')
 
